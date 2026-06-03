@@ -48,7 +48,7 @@ Use index name matching `MONGODB_VECTOR_INDEX_NAME`.
 ## 3. Ingest CSV dataset
 
 ```bash
-python -m scripts.ingest_kb --csv "C:\Users\731000242\Downloads\RAG-dataset\rag_sample_qas_from_kis.csv" --drop
+python -m scripts.ingest_kb --csv "C:\Users\rag_sample_qas_from_kis.csv" --drop
 ```
 
 ## 4. Run locally
